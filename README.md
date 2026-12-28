@@ -40,7 +40,7 @@ jmeter -n -t jmeter/shop-test.jmx -l results.jtl -e -o report
 | Users | 30 per group (90 total) |
 | Ramp-up | 10 s |
 | Duration | 120 s |
-| Think time | None |
+| Think time | 300 ms before each request |
 
 ## Apply the fix
 
