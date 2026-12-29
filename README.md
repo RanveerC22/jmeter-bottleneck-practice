@@ -74,6 +74,8 @@ Results will differ from machine to machine.
 
 Removing the lock is fine for this demo. In a real system, a lock may protect shared data, so check that before changing it.
 
+Blog: https://ranveerrchavare.blogspot.com/2026/12/one-keyword-26-seconds-finding.html
+
 ## Author
 
 Ranveer Chavare
